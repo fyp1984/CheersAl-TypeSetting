@@ -1,0 +1,21 @@
+{
+  "name": "CheersAI TypeSetting",
+  "short_name": "TypeSetting",
+  "description": "CheersAI 内容排版与发布工作台",
+  "theme_color": "#1B4FE4",
+  "background_color": "#F9FAFB",
+  "display": "standalone",
+  "start_url": "/md/",
+  "icons": [
+    {
+      "src": "/CheersAI-Logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/CheersAI-Logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

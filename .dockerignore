@@ -1,0 +1,14 @@
+.git
+.github
+.husky
+.vscode
+node_modules
+apps/web/node_modules
+apps/web/dist
+apps/web/.wxt
+dist
+coverage
+playwright-report
+test-results
+.DS_Store
+*.log

@@ -1,0 +1,79 @@
+@import 'tailwindcss';
+@config '../../tailwind.config.cjs';
+
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
+}
+
+@layer base {
+  :root {
+    --background: 210 50% 99%;
+    --foreground: 223 46% 9%;
+    --card: 0 0% 100%;
+    --card-foreground: 223 46% 9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 223 46% 9%;
+    --primary: 224 79% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 60% 96%;
+    --secondary-foreground: 223 40% 18%;
+    --muted: 220 40% 97%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 219 100% 97%;
+    --accent-foreground: 224 79% 40%;
+    --destructive: 0 70% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 22% 88%;
+    --input: 220 22% 88%;
+    --ring: 219 100% 74%;
+    --radius: 0.75rem;
+    --blockquote-background: #eff4ff;
+  }
+
+  .dark {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+    --card: 222 47% 14%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222 47% 14%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 220 100% 74%;
+    --primary-foreground: 222 47% 11%;
+    --secondary: 223 30% 20%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 223 24% 18%;
+    --muted-foreground: 217 15% 70%;
+    --accent: 223 24% 18%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 45%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 223 24% 24%;
+    --input: 223 24% 24%;
+    --ring: 219 100% 74%;
+    --blockquote-background: #182338;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html,
+  body,
+  #app {
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background-image: radial-gradient(circle at top left, rgba(43, 98, 240, 0.14), transparent 28%);
+  }
+}

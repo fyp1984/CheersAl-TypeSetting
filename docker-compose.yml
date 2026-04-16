@@ -1,0 +1,9 @@
+services:
+  cheersai-typesetting:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - '8090:80'
+    environment:
+      NODE_ENV: production
