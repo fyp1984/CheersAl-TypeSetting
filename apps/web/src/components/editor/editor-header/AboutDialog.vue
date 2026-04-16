@@ -5,9 +5,8 @@ const props = defineProps({
     default: false,
   },
 })
-
 const emit = defineEmits([`close`])
-
+const assetBase = import.meta.env.BASE_URL
 function onUpdate(val: boolean) {
   if (!val) {
     emit(`close`)
@@ -22,7 +21,7 @@ function onUpdate(val: boolean) {
         <DialogTitle>关于</DialogTitle>
       </DialogHeader>
       <div class="text-center flex flex-col items-center gap-4 py-2">
-        <img class="brand-logo" src="/CheersAI-Logo.png" alt="CheersAI">
+        <img class="brand-logo" :src="`${assetBase}CheersAI-Logo.png`" alt="CheersAI">
         <div>
           <h3 class="text-xl font-semibold text-slate-950">
             CheersAI-TS

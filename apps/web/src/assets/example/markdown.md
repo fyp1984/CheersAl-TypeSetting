@@ -59,7 +59,7 @@ Markdown 中的段落就是一行接一行的文本。要创建新段落，只�
 
 查看内部指南：请使用团队发布规范与内容模板。
 
-![CheersAI](/CheersAI-Logo.png)
+![CheersAI](./CheersAI-Logo.png)
 
 轻松实现富媒体内容展示！
 
@@ -311,5 +311,5 @@ Markdown 是一种简单、强大且易于掌握的标记语言，通过学习�
 ---
 
 <center>
-    <img src="/CheersAI-Logo.png" alt="CheersAI" style="width: 100px;">
+    <img src="./CheersAI-Logo.png" alt="CheersAI" style="width: 100px;">
 </center>

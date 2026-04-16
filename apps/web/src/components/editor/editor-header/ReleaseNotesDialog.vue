@@ -5,9 +5,8 @@ const props = defineProps({
     default: false,
   },
 })
-
 const emit = defineEmits([`close`])
-
+const assetBase = import.meta.env.BASE_URL
 const sections = [
   {
     title: `产品定位`,
@@ -29,7 +28,7 @@ const sections = [
     title: `部署与使用`,
     items: [
       `本地开发可使用 pnpm install 与 pnpm web dev。`,
-      `本地交付可通过 docker compose up --build -d 启动，访问 /md/ 路径。`,
+      `本地交付可通过 docker compose up --build -d 启动，访问 /CheersAI-TS/ 路径。`,
       `当前 UI 采用 CheersAI 品牌标识、设计 Token 与轻量 PWA 离线支持。`,
     ],
   },
@@ -58,7 +57,7 @@ function onUpdate(val: boolean) {
       </DialogHeader>
       <div class="release-content">
         <div class="release-hero">
-          <img class="brand-logo" src="/CheersAI-Logo.png" alt="CheersAI">
+          <img class="brand-logo" :src="`${assetBase}CheersAI-Logo.png`" alt="CheersAI">
           <div>
             <h3>CheersAI-TS</h3>
             <p>内容排版与发布工作台</p>

@@ -10,11 +10,11 @@ docker compose up --build -d
 
 - 默认端口：`8090`
 - 默认运行模式：`production`
-- 静态资源由 `nginx` 提供，根路径映射为 `/md/`
+- 静态资源由 `nginx` 提供，根路径映射为 `/CheersAI-TS/`
 
 ## Access
 
-- http://127.0.0.1:8090/md/
+- http://127.0.0.1:8090/CheersAI-TS/
 
 ## Verify
 
@@ -27,6 +27,6 @@ docker compose up --build -d
 ## Quick Checks
 
 ```bash
-curl -I http://127.0.0.1:8090/md/
-curl -I http://127.0.0.1:8090/md/manifest.webmanifest
+curl -I http://127.0.0.1:8090/CheersAI-TS/
+curl -I http://127.0.0.1:8090/CheersAI-TS/manifest.webmanifest
 ```

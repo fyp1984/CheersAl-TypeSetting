@@ -6,6 +6,6 @@ RUN pnpm install --no-frozen-lockfile && pnpm web build
 
 FROM nginx:alpine
 COPY docker/nginx.cheersai-typesetting.conf /etc/nginx/conf.d/default.conf
-COPY --from=builder /app/apps/web/dist /usr/share/nginx/html/md
+COPY --from=builder /app/apps/web/dist /usr/share/nginx/html/CheersAI-TS
 EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]

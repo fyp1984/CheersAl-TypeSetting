@@ -22,6 +22,7 @@ const editorStore = useEditorStore()
 const themeStore = useThemeStore()
 const renderStore = useRenderStore()
 const uiStore = useUIStore()
+const assetBase = import.meta.env.BASE_URL
 const exportStore = useExportStore()
 
 const { editor } = storeToRefs(editorStore)
@@ -242,7 +243,7 @@ function copyToWeChat() {
     class="header-container h-15 flex flex-wrap items-center justify-between px-5 relative"
   >
     <div class="brand-lockup flex items-center gap-3">
-      <img class="brand-logo" src="/CheersAI-Logo.png" alt="CheersAI">
+      <img class="brand-logo" :src="`${assetBase}CheersAI-Logo.png`" alt="CheersAI">
       <div class="brand-copy">
         <strong>CheersAI-TS</strong>
         <span>内容排版与发布工作台</span>

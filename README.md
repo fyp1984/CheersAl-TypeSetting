@@ -30,7 +30,7 @@ pnpm install
 pnpm web dev
 ```
 
-默认访问地址：`http://localhost:5173/md/`
+默认访问地址：`http://localhost:5173/CheersAI-TS/`
 
 ## 本地验证
 
@@ -45,7 +45,7 @@ pnpm test
 docker compose up --build -d
 ```
 
-默认访问地址：`http://127.0.0.1:8090/md/`
+默认访问地址：`http://127.0.0.1:8090/CheersAI-TS/`
 
 ## 交付边界
 

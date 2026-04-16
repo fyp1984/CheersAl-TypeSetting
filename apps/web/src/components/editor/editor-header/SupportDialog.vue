@@ -5,9 +5,8 @@ const props = defineProps({
     default: false,
   },
 })
-
 const emit = defineEmits([`close`])
-
+const assetBase = import.meta.env.BASE_URL
 function onUpdate(val: boolean) {
   if (!val) {
     emit(`close`)
@@ -34,7 +33,7 @@ function onUpdate(val: boolean) {
           </p>
         </div>
         <div class="qrcode-shell">
-          <img class="qrcode-img" src="/wechat-support-qrcode.png" alt="CheersAI 微信公众号二维码">
+          <img class="qrcode-img" :src="`${assetBase}wechat-support-qrcode.png`" alt="CheersAI 微信公众号二维码">
         </div>
       </div>
       <DialogFooter class="sm:justify-center">

@@ -11,6 +11,7 @@ defineProps<{
 
 const renderStore = useRenderStore()
 const uiStore = useUIStore()
+const previewLogoUrl = `url(${import.meta.env.BASE_URL}CheersAI-Logo.png)`
 
 const { output } = storeToRefs(renderStore)
 const { isMobile, viewMode, previewDevice } = storeToRefs(uiStore)
@@ -103,7 +104,8 @@ defineExpose({
     .loading__img {
       width: 75px;
       height: 75px;
-      background: url('/CheersAI-Logo.png') no-repeat;
+      background-image: v-bind(previewLogoUrl);
+      background-repeat: no-repeat;
       margin: 1em auto;
       background-size: cover;
     }

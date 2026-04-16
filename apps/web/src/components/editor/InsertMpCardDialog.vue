@@ -7,6 +7,7 @@ const editorStore = useEditorStore()
 const uiStore = useUIStore()
 const { toggleShowInsertMpCardDialog } = uiStore
 const mpAccountsStore = useMpAccountsStore()
+const assetBase = import.meta.env.BASE_URL
 
 // 搜索关键词
 const searchKeyword = ref('')
@@ -50,7 +51,7 @@ const VERIFY_LABELS: Record<string, string> = {
 
 /** 组装 HTML 片段 */
 function buildMpHtml(account: MpAccount) {
-  const logo = account.logo || '/CheersAI-Logo.png'
+  const logo = account.logo || `${assetBase}CheersAI-Logo.png`
   const attrs = [
     `data-pluginname="mpprofile"`,
     `data-id="${account.mpId}"`,
