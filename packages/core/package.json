@@ -11,16 +11,16 @@
     "./theme": "./src/theme/index.ts"
   },
   "dependencies": {
-    "@antv/infographic": "^0.2.16",
+    "@antv/infographic": "^0.2.19",
     "@md/shared": "workspace:*",
-    "es-toolkit": "^1.45.1",
-    "fflate": "^0.8.2",
+    "es-toolkit": "^1.49.0",
+    "fflate": "^0.8.3",
     "front-matter": "^4.0.2",
     "highlight.js": "^11.11.1",
-    "isomorphic-dompurify": "^3.8.0",
-    "marked": "^18.0.0",
-    "mermaid": "^11.14.0",
-    "postcss": "^8.5.9",
+    "isomorphic-dompurify": "^3.18.0",
+    "marked": "^18.0.5",
+    "mermaid": "^11.16.0",
+    "postcss": "^8.5.16",
     "postcss-calc": "^10.1.1",
     "postcss-custom-properties": "^15.0.1"
   },
